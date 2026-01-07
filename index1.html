@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>css</title>
+    <link rel="stylesheet" href="index.css">
+    <!--this is the internal styling-->
+    <style> /*this is the elemnt selctor*/
+        h1{
+            color: red;
+        }
+        p{
+            color:black;
+        } /*universal selctor = it is used for making all elements of same properties like color size etc. */ 
+/* ID SELCTOR*/
+#first{color: blue;}
+.second{color: brown;}
+/* group selector   */
+h4,h5,h6{color: chocolate;}
+/*descdant selctor*/
+div p{color: blue;}
+    </style>
+
+</head>
+<body>
+<h1>this is the heading</h1>
+<p>this is the paragraph</p>
+<!--inline styling-->
+<h2 style="color: black;">this is the second heading </h2>
+<p style="color: green;">this is the secind paragraph used for inline styling </p>
+<!--for external styling-->
+<h3>this is the paragraph used for enternal styling</h3>
+<div id="first">first div</div>
+<div class="second">second div</div>
+<h4>this is the heading used for group selctor </h4>
+<h5>this is the heading used for group selctor</h5>
+<h6>this is the heading used for group selctor</h6>
+<div><p>this is used for descedant selector</p></div>
+</body>
+</html>
